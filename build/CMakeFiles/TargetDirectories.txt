@@ -1,0 +1,4 @@
+/mnt/d/_prjs2025/TSI_BTM/rina119/build/CMakeFiles/version.dir
+/mnt/d/_prjs2025/TSI_BTM/rina119/build/CMakeFiles/btmappR.dir
+/mnt/d/_prjs2025/TSI_BTM/rina119/build/CMakeFiles/edit_cache.dir
+/mnt/d/_prjs2025/TSI_BTM/rina119/build/CMakeFiles/rebuild_cache.dir

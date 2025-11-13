@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/btm_io.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/btm_io.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/btm_io.c",
+  "output": "CMakeFiles/btmappR.dir/src/btm_io.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/crc32s.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/crc32s.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/crc32s.c",
+  "output": "CMakeFiles/btmappR.dir/src/crc32s.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/gpio.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/gpio.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/gpio.c",
+  "output": "CMakeFiles/btmappR.dir/src/gpio.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/main.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/main.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/main.c",
+  "output": "CMakeFiles/btmappR.dir/src/main.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/mem_map.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/mem_map.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/mem_map.c",
+  "output": "CMakeFiles/btmappR.dir/src/mem_map.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/net_statistics.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/net_statistics.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/net_statistics.c",
+  "output": "CMakeFiles/btmappR.dir/src/net_statistics.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/trace_log.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/trace_log.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/trace_log.c",
+  "output": "CMakeFiles/btmappR.dir/src/trace_log.c.o"
+},
+{
+  "directory": "/mnt/d/_prjs2025/TSI_BTM/rina119/build",
+  "command": "/opt/fsl-imx-fb/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc   -mthumb -mfpu=neon -mfloat-abi=hard -mcpu=cortex-a9 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi --sysroot=/opt/fsl-imx-fb/6.6-scarthgap/sysroots/cortexa9t2hf-neon-poky-linux-gnueabi  -I/mnt/d/_prjs2025/TSI_BTM/rina119/src  -O2 -pipe -g -feliminate-unused-debug-types  -o CMakeFiles/btmappR.dir/src/uart.c.o -c /mnt/d/_prjs2025/TSI_BTM/rina119/src/uart.c",
+  "file": "/mnt/d/_prjs2025/TSI_BTM/rina119/src/uart.c",
+  "output": "CMakeFiles/btmappR.dir/src/uart.c.o"
+}
+]
